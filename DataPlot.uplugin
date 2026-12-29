@@ -1,0 +1,22 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "DataPlot",
+  "Description": "Know what people do in your game, with privacy rules built in.",
+  "Category": "Analytics",
+  "CreatedBy": "DataPlot",
+  "CreatedByURL": "https://github.com/usedataplot",
+  "DocsURL": "https://github.com/usedataplot/dataplot-unreal#readme",
+  "SupportURL": "https://github.com/usedataplot/dataplot-unreal/issues",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "DataPlot",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
